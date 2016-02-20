@@ -1,5 +1,8 @@
 Welcome to the DreamTeam wiki!
 
+
+![](![](https://pp.vk.me/c628420/v628420919/397ae/6WrsBvJBcok.jpg))
+
 # Responsibilities:
 1. Krivenko Petr - Scrum Master;
 2. Zakharchenko Vitaliy - Programmer;
