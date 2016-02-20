@@ -7,6 +7,8 @@ Welcome to the DreamTeam wiki!
 4. Mazun Anton - Tester;
 5. Chumak Karina - Tester + Bring alcohol to the team;
 6. Pyvovarchuk Alexandra - Tester;
+
+
 ![](https://pp.vk.me/c628420/v628420919/397ae/6WrsBvJBcok.jpg)
 
 ## Project info: 
