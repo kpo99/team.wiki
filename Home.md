@@ -2,11 +2,11 @@ Welcome to the DreamTeam wiki!
 
 # Responsibilities:
 1. Krivenko Petr - Scrum Master;
-2. Zakharchenko Vitaliy - Programmer;
-3. Lobov Vitaliy - Programmer;
-4. Mazun Anton - Tester;
-5. Chumak Karina - Tester + Bring alcohol to the team;
-6. Pyvovarchuk Alexandra - Tester;
+2. Zakharchenko Vitaliy;
+3. Lobov Vitaliy - Tester;
+4. Mazun Anton;
+5. Chumak Karina;
+6. Pyvovarchuk Alexandra;
 
 ![](https://pp.vk.me/c628420/v628420919/397ae/6WrsBvJBcok.jpg)
 ## Project info: 
