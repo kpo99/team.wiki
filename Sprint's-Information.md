@@ -1,7 +1,7 @@
 # **Команда DreamTeam, спринт 1;**
 
  **Ціль спринта:**
- - Бета реліз
+ - Демонстрація набору функцій керування  машинкою.
 
 **Беклог спринта:**
  https://docs.google.com/spreadsheets/d/1xdlsQO3zqT1x2ot9vkp8wY_5NwXqPp6G2kIZieiBTow/edit#gid=1508500117
